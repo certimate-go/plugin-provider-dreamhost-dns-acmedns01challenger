@@ -1,0 +1,6 @@
+{
+  "plugin.dreamhost-dns.name": "DreamHost",
+  "plugin.dreamhost-dns.description": "通过 DreamHost 完成 ACME DNS-01 验证。",
+  "plugin.dreamhost-dns.access.apiKey": "API 密钥",
+  "plugin.dreamhost-dns.config.httpTimeout": "HTTP 超时"
+}

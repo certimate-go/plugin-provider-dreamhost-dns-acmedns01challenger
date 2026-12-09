@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "dreamhost-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.dreamhost-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

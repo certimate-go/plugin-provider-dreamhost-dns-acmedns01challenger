@@ -1,0 +1,6 @@
+{
+  "plugin.dreamhost-dns.name": "DreamHost",
+  "plugin.dreamhost-dns.description": "ACME DNS-01 via DreamHost.",
+  "plugin.dreamhost-dns.access.apiKey": "API key",
+  "plugin.dreamhost-dns.config.httpTimeout": "API request timeout in seconds"
+}
